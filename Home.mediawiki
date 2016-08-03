@@ -1,0 +1,9 @@
+Welcome to the f1bccbfc wiki!
+metricclogs {
+trigger time: 1470187621922
+trigger id: 2228483
+profiled: 890029
+atm_callendevent {
+timestamp: 1470187621922
+call_id "7376ec3e"
+codec: kcodectypeamrnb 
